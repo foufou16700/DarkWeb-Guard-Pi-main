@@ -1,0 +1,5 @@
+name = "darkweb-guard-pi-main"
+compatibility_date = "2026-12-20"
+
+[assets]
+directory = "./"
